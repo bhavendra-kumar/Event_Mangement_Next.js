@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1",
+    "title": "Community Coding Meetup",
+    "date": "2025-12-05",
+    "location": "Main Hall, City Library",
+    "description": "An evening of lightning talks and pair programming with local developers. Beginners welcome."
+  },
+  {
+    "id": "2",
+    "title": "Startup Pitch Night",
+    "date": "2026-01-15",
+    "location": "Innovation Hub",
+    "description": "Founders present short pitches and get feedback from mentors and investors. Networking afterwards."
+  },
+  {
+    "id": "3",
+    "title": "Design Sprint Workshop",
+    "date": "2026-02-20",
+    "location": "Conference Room B",
+    "description": "Hands-on workshop on rapid prototyping and user testing. Bring a laptop."
+  }
+]
